@@ -1,4 +1,4 @@
-# Welcome to the bookmarkchecker wiki!
+# Welcome to the bookmarkchecker wiki
 
 ## preface
 
